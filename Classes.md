@@ -6,8 +6,8 @@ Classes:
 1. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Fighter-Class">Fighter</a>
 2. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Hunter-Class">Hunter</a>
 3. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Sniper-Class">Sniper</a>
-4. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Medic-Class">Sniper</a>
-5. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Support-Class">Sniper</a>
-6. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Heavy-Class">Sniper</a>
-7. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Gunner-Class">Sniper</a>
-8. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Trapper-Class">Sniper</a>
+4. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Medic-Class">Medic</a>
+5. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Support-Class">Support</a>
+6. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Heavy-Class">Heavy</a>
+7. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Gunner-Class">Gunner</a>
+8. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Trapper-Class">Trapper</a>
