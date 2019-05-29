@@ -5,7 +5,7 @@ At the beginning, you will be asked to select a class. Read through this careful
 Classes:
 1. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Fighter-Class">Fighter</a>
 2. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Hunter-Class">Hunter</a>
-3. Sniper
+3. <a href="https://github.com/Sh4dowGaming/cloudshock_Wiki/wiki/Sniper-Class">Sniper</a>
 4. Medic
 5. Support
 6. Heavy
